@@ -1,0 +1,6 @@
+{
+  "name": "Basileus Technologies EMS",
+  "description": "Enterprise Employee Management System for Basileus Technologies with role-based Employee, Supervisor, and Manager portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
